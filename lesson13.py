@@ -1,3 +1,4 @@
+#逻辑运算符
 #If applicant has high income AND good credit
 #Eligible for load
 has_high_income = True
